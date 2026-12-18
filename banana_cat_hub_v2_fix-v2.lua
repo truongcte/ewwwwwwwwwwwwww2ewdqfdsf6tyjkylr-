@@ -7,16 +7,16 @@ local CONFIG = {
     AUTO_ANTI_LAG = true,
     CLEAR_OLD_UI = true,
     DEBUG_LOG = true,
+    local CONFIG = {
+    TIMEOUT = 10,
+    AUTO_ANTI_LAG = true,
+    CLEAR_OLD_UI = true,
+    DEBUG_LOG = true,
     SOURCES = {
-        "https://raw.githubusercontent.com/obiiyeuem/vthangsitink/main/BananaHub.lua",
-        "https://raw.githubusercontent.com/kimprobloxdz/Banana-Free/refs/heads/main/Protected_5609200582002947.lua.txt",
+        "https://raw.githubusercontent.com/truongcte/ewwwwwwwwwwwwww2ewdqfdsf6tyjkylr-/refs/heads/main/truong_hub_v3.lua",
     },
     UI_NAMES = {
-        "BananaHub",
-        "BananaCatHub",
-        "BananaUI",
-        "BananaHubV2",
-        "BananaCatV2",
+        "BananaHub", "BananaCatHub", "BananaUI", "BananaHubV2", "BananaCatV2", "TruongCteLoading",
     },
 }
 
